@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автоматическое видео</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        video {
+            max-width: 100%;
+            height: auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .instructions {
+            position: absolute;
+            top: 10px;
+            color: #333;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="instructions">
+        Видео играет автоматически. Нажмите на иконку динамика, чтобы услышать звук.
+    </div>
+
+    <video controls autoplay muted playsinline>
+        <!-- Замените "путь_к_вашему_видеофайлу.mp4" на реальный адрес вашего видео -->
+        <source src="путь_к_вашему_видеофайлу.mp4" type="video/mp4">
+        
+        <!-- Этот текст увидят пользователи старых браузеров -->
+        Ваш браузер не поддерживает тег video.
+    </video>
+
+</body>
+</html>
